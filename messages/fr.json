@@ -10,7 +10,7 @@
   "home": {
     "hero": {
       "badge": "Bureau d'études indépendant",
-      "title": "Ingénieurie,\nDéveloppement,\nConceil.",
+      "title": "Ingénieurie,\nDéveloppement,\nConseil.",
       "subtitle": "INDEP accompagne les maîtres d'ouvrage publics et privés dans leurs projets techniques avec rigueur, expertise et indépendance.",
       "cta_primary": "Découvrir nos services",
       "cta_secondary": "Nous contacter"
@@ -22,7 +22,7 @@
       "engineering_desc": "Études techniques, calculs de structure, dimensionnement et dossiers réglementaires pour tous types de projets.",
       "development_title": "Développement",
       "development_desc": "Pilotage de projets, coordination d'équipes pluridisciplinaires et suivi de chantier de la conception à la livraison.",
-      "consulting_title": "Conceil",
+      "consulting_title": "Conseil",
       "consulting_desc": "Expertise indépendante, audits techniques, diagnostics et accompagnement stratégique pour sécuriser vos décisions.",
       "bim_title": "BIM & Digital",
       "bim_desc": "Coordination BIM, modélisation 3D et maquette numérique pour une gestion collaborative et précise de vos projets.",
@@ -59,7 +59,7 @@
     "development_title": "Développement",
     "development_desc": "INDEP assure le pilotage complet de vos projets. De la conception à la livraison, nous veillons au respect des délais, des coûts et de la qualité.",
     "development_items": ["Montage et planification de projet", "Direction de l'exécution des travaux", "Ordonnancement, Pilotage, Coordination", "Assistance aux opérations de réception", "Contrôle qualité et conformité"],
-    "consulting_title": "Conceil",
+    "consulting_title": "Conseil",
     "consulting_desc": "Missions d'expertise indépendante : audits, diagnostics, expertises contradictoires et accompagnement technique lors de décisions critiques ou de litiges.",
     "consulting_items": ["Audit et diagnostic structurel", "Expertise technique indépendante", "Assistance à maîtrise d'ouvrage", "Due diligence technique", "Conseil en développement durable"],
     "bim_title": "BIM & Digital",
@@ -119,7 +119,7 @@
     "hours_value": "Lun – Ven : 9h00 – 18h00"
   },
   "footer": {
-    "tagline": "Ingénieurie · Développement · Conceil",
+    "tagline": "Ingénieurie · Développement · Conseil",
     "services": "Services",
     "company": "Entreprise",
     "legal": "Mentions légales",

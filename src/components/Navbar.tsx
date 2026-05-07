@@ -52,7 +52,7 @@ export default function Navbar() {
           </div>
           <div className="w-full h-px bg-white/50 my-0.5" />
           <span className="font-sans font-light text-white/70 text-[7px] uppercase tracking-widest whitespace-nowrap">
-            Ingénieurie · Développement · Conceil
+            Ingénieurie · Développement · Conseil
           </span>
         </Link>
 

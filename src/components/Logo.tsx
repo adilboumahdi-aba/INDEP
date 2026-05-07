@@ -33,7 +33,7 @@ export default function Logo({ size = 'md', className = '' }: LogoProps) {
       <span
         className={`font-sans font-light text-white/80 uppercase tracking-widest whitespace-nowrap ${s.tagline}`}
       >
-        Ingénieurie, Développement, Conceil
+        Ingénieurie, Développement, Conseil
       </span>
     </div>
   );

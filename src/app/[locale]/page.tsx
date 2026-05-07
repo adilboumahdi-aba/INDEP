@@ -120,7 +120,7 @@ function HomeContent() {
                 </div>
                 <div className="w-full h-0.5 bg-white/50 my-2" />
                 <span className="font-sans font-light text-white/70 uppercase tracking-[0.25em] whitespace-nowrap" style={{ fontSize: 'clamp(0.5rem, 1.5vw, 0.75rem)' }}>
-                  Ingénieurie, Développement, Conceil
+                  Ingénieurie, Développement, Conseil
                 </span>
               </div>
             </div>

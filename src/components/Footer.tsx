@@ -19,7 +19,7 @@ export default function Footer() {
               </div>
               <div className="w-full h-px bg-white/40 my-1" />
               <span className="font-sans font-light text-white/60 text-[7px] uppercase tracking-widest whitespace-nowrap">
-                Ingénieurie, Développement, Conceil
+                Ingénieurie, Développement, Conseil
               </span>
             </div>
             <p className="text-white/60 text-sm leading-relaxed">{t('tagline')}</p>
@@ -31,7 +31,7 @@ export default function Footer() {
               {t('services')}
             </h3>
             <ul className="space-y-2.5">
-              {['Ingénieurie', 'Développement', 'Conceil', 'BIM & Digital'].map((s) => (
+              {['Ingénieurie', 'Développement', 'Conseil', 'BIM & Digital'].map((s) => (
                 <li key={s}>
                   <Link href="/services" className="text-white/55 hover:text-white text-sm transition-colors">
                     {s}

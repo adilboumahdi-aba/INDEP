@@ -10,7 +10,7 @@ const exo2 = Exo_2({
 });
 
 export const metadata: Metadata = {
-  title: 'INDEP — Ingénieurie, Développement, Conceil',
+  title: 'INDEP — Ingénieurie, Développement, Conseil',
   description:
     "Bureau d'études indépendant spécialisé en ingénieurie, développement de projets et conseil technique.",
 };
