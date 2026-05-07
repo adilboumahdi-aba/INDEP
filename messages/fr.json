@@ -1,0 +1,129 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "about": "À propos",
+    "references": "Références",
+    "contact": "Contact",
+    "cta": "Contactez-nous"
+  },
+  "home": {
+    "hero": {
+      "badge": "Bureau d'études indépendant",
+      "title": "Ingénieurie,\nDéveloppement,\nConceil.",
+      "subtitle": "INDEP accompagne les maîtres d'ouvrage publics et privés dans leurs projets techniques avec rigueur, expertise et indépendance.",
+      "cta_primary": "Découvrir nos services",
+      "cta_secondary": "Nous contacter"
+    },
+    "services": {
+      "title": "Nos Expertises",
+      "subtitle": "Une gamme complète de services pour répondre à vos enjeux les plus complexes.",
+      "engineering_title": "Ingénieurie",
+      "engineering_desc": "Études techniques, calculs de structure, dimensionnement et dossiers réglementaires pour tous types de projets.",
+      "development_title": "Développement",
+      "development_desc": "Pilotage de projets, coordination d'équipes pluridisciplinaires et suivi de chantier de la conception à la livraison.",
+      "consulting_title": "Conceil",
+      "consulting_desc": "Expertise indépendante, audits techniques, diagnostics et accompagnement stratégique pour sécuriser vos décisions.",
+      "bim_title": "BIM & Digital",
+      "bim_desc": "Coordination BIM, modélisation 3D et maquette numérique pour une gestion collaborative et précise de vos projets.",
+      "discover": "En savoir plus"
+    },
+    "stats": {
+      "years": "années d'expérience",
+      "projects": "projets réalisés",
+      "clients": "clients satisfaits",
+      "experts": "experts"
+    },
+    "why": {
+      "title": "Pourquoi INDEP ?",
+      "subtitle": "Notre indépendance est notre force. Elle garantit des avis objectifs dans votre seul intérêt.",
+      "ind_title": "Indépendance",
+      "ind_desc": "Aucun lien avec les entreprises de travaux. Nos avis sont 100 % objectifs.",
+      "prec_title": "Précision",
+      "prec_desc": "Des études rigoureuses basées sur les dernières normes et méthodes de calcul.",
+      "inno_title": "Innovation",
+      "inno_desc": "BIM et outils numériques avancés pour optimiser la qualité de nos prestations.",
+      "eng_title": "Engagement",
+      "eng_desc": "Une équipe dédiée, réactive et impliquée dans la réussite de chaque projet."
+    },
+    "cta_title": "Un projet ? Parlons-en.",
+    "cta_subtitle": "Nos experts analysent vos besoins et vous proposent des solutions sur mesure.",
+    "cta_button": "Prendre contact"
+  },
+  "services": {
+    "hero_title": "Nos Services",
+    "hero_subtitle": "Des prestations d'ingénierie sur mesure pour accompagner vos projets de A à Z.",
+    "engineering_title": "Ingénieurie",
+    "engineering_desc": "Notre bureau d'études réalise des études techniques complètes pour tous types de projets : bâtiments, ouvrages d'art, infrastructures. Calcul de structures, études géotechniques, plans d'exécution et dossiers réglementaires.",
+    "engineering_items": ["Calcul de structure et dimensionnement", "Études géotechniques et fondations", "Plans d'exécution et détails techniques", "Dossier de consultation des entreprises", "Études de faisabilité et avant-projets"],
+    "development_title": "Développement",
+    "development_desc": "INDEP assure le pilotage complet de vos projets. De la conception à la livraison, nous veillons au respect des délais, des coûts et de la qualité.",
+    "development_items": ["Montage et planification de projet", "Direction de l'exécution des travaux", "Ordonnancement, Pilotage, Coordination", "Assistance aux opérations de réception", "Contrôle qualité et conformité"],
+    "consulting_title": "Conceil",
+    "consulting_desc": "Missions d'expertise indépendante : audits, diagnostics, expertises contradictoires et accompagnement technique lors de décisions critiques ou de litiges.",
+    "consulting_items": ["Audit et diagnostic structurel", "Expertise technique indépendante", "Assistance à maîtrise d'ouvrage", "Due diligence technique", "Conseil en développement durable"],
+    "bim_title": "BIM & Digital",
+    "bim_desc": "Spécialistes du processus BIM, nous accompagnons les équipes dans la mise en place d'une démarche BIM et la création de maquettes numériques fiables et collaboratives.",
+    "bim_items": ["Convention BIM et plan d'exécution BIM", "Modélisation Revit, ArchiCAD, Civil 3D", "Coordination et synthèse des maquettes", "BIM Management sur toutes phases", "Simulation énergétique et thermique"]
+  },
+  "about": {
+    "hero_title": "À propos d'INDEP",
+    "hero_subtitle": "Un bureau d'études fondé sur les valeurs d'indépendance, de rigueur et d'excellence technique.",
+    "story_title": "Notre histoire",
+    "story_p1": "INDEP est un bureau d'études pluridisciplinaire indépendant spécialisé dans l'ingénierie du bâtiment et des infrastructures. Nous accompagnons des maîtres d'ouvrage publics et privés dans leurs projets les plus ambitieux, en apportant une expertise technique de haut niveau et un regard objectif.",
+    "story_p2": "Notre équipe d'ingénieurs et d'experts couvre l'ensemble des disciplines nécessaires à la réussite de vos projets : ingénieurie structurelle, génie civil, développement de projets, conseil stratégique et BIM.",
+    "values_title": "Nos valeurs",
+    "v1_title": "Indépendance",
+    "v1_text": "Aucun lien capitalistique avec des entreprises de construction. Cette indépendance garantit l'objectivité et la neutralité de nos avis.",
+    "v2_title": "Excellence",
+    "v2_text": "Nos équipes se forment continuellement aux dernières normes et technologies pour vous offrir le meilleur de l'ingénierie.",
+    "v3_title": "Engagement",
+    "v3_text": "Nous nous engageons pleinement à vos côtés, avec réactivité et transparence, du brief initial à la livraison finale.",
+    "v4_title": "Innovation",
+    "v4_text": "Pionniers du BIM et des outils numériques avancés, nous intégrons les meilleures technologies pour optimiser nos prestations.",
+    "team_title": "Notre équipe",
+    "team_subtitle": "Des ingénieurs et experts passionnés au service de vos projets."
+  },
+  "references": {
+    "hero_title": "Nos Références",
+    "hero_subtitle": "Une sélection de projets réalisés témoignant de notre expertise et savoir-faire.",
+    "filter_all": "Tous",
+    "filter_building": "Bâtiment",
+    "filter_civil": "Génie Civil",
+    "filter_industrial": "Industriel",
+    "filter_infra": "Infrastructure",
+    "year": "Année"
+  },
+  "contact": {
+    "hero_title": "Contactez-nous",
+    "hero_subtitle": "Notre équipe est à votre disposition pour étudier votre projet et vous proposer des solutions adaptées.",
+    "form_name": "Nom complet *",
+    "form_email": "Adresse e-mail *",
+    "form_phone": "Téléphone",
+    "form_subject": "Objet *",
+    "form_message": "Votre message *",
+    "form_send": "Envoyer le message",
+    "form_success": "Message envoyé ! Nous vous répondrons dans les plus brefs délais.",
+    "sub1": "Demande d'étude",
+    "sub2": "Développement de projet",
+    "sub3": "Expertise technique",
+    "sub4": "Partenariat",
+    "sub5": "Autre",
+    "addr_label": "Adresse",
+    "addr_value": "12 Avenue de l'Ingénierie, 75008 Paris",
+    "phone_label": "Téléphone",
+    "phone_value": "+33 1 42 56 78 90",
+    "email_label": "E-mail",
+    "email_value": "contact@indep-engineering.fr",
+    "hours_label": "Horaires",
+    "hours_value": "Lun – Ven : 9h00 – 18h00"
+  },
+  "footer": {
+    "tagline": "Ingénieurie · Développement · Conceil",
+    "services": "Services",
+    "company": "Entreprise",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "rights": "Tous droits réservés."
+  }
+}
